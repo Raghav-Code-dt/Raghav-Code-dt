@@ -22,7 +22,7 @@
 <br /></details><details>
 <summary><strong>Infrastructure, Frontend & Tooling</strong></summary>
 <br /></details>GitHub Analytics<div align="center"><p>
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Raghav-Code-dt&show_icons=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&hide_border=true&include_all_commits=true" alt="Raghav's GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Raghav-Code-dt&show_icons=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&hide_border=true" alt="Raghav's GitHub Stats" />
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raghav-Code-dt&layout=compact&theme=transparent&title_color=38BDF8&text_color=94A3B8&hide_border=true&langs_count=6" alt="Top Languages" />
 </p><p>
 <img src="https://streak-stats.demolab.com/?user=Raghav-Code-dt&theme=transparent&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=E2E8F0&sideNums=E2E8F0&hide_border=true" alt="GitHub Streak" />
