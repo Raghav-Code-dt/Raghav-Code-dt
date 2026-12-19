@@ -1,6 +1,6 @@
 <div align="center"><!-- Animated Typing Header -->
 <a href="https://github.com/Raghav-Code-dt">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Raghav+Goel+%F0%9F%91%8B;Backend+%26+Distributed+Systems+Engineer;C%2B%2B+%E2%80%A2+Go+%E2%80%A2+TypeScript+%E2%80%A2+Python" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Raghav+Goel+%F0%9F%91%8B;Backend+%26+AI+Systems+Engineer;C%2B%2B+%E2%80%A2+Go+%E2%80%A2+TypeScript+%E2%80%A2+Python" alt="Typing SVG" />
 </a><p>
 <strong>B.Tech IT @ IIIT Una</strong> · Building fault-tolerant distributed systems, low-latency infrastructure, and production AI agents.
 </p><!-- Social & Contact Badges -->
